@@ -17,9 +17,9 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 
-Puede comprobarse las LoC [aquí](https://github.com/Mantecao-EGC/mantecao-hub/graphs/contributors)
+Las adiciones de cada miembro al proyecto pueden identificarse [aquí](https://github.com/Mantecao-EGC/mantecao-hub/graphs/contributors)
 
-Puede comprobarse las Issues [aquí](https://github.com/orgs/Mantecao-EGC/projects/1/views/3)
+Las issues asignadas a cada miembro pueden consultarse [aquí](https://github.com/orgs/Mantecao-EGC/projects/1/views/3)
 
 Las horas se puede comprobar con el campo "estimate" de las "issues" visibles en la vista anteriormente indicada, considerando que la estimación siempre se hace a la alza
 
