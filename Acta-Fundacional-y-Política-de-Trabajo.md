@@ -304,6 +304,8 @@ Si se está desarrollando la funcionalidad relacionada con la issue #3 llamada "
 Feat-3/Diseñar-las-politicas-de-gestión
 ```
 
+- **Enhancement**: Para la mejoría de partes del sistema ya existentes (adición de tests, optimización de scripts...). Cada nueva mejoría debe desarrollarse en una rama de característica (enhancement branch). El nombre de la rama debe seguir el siguiente formato:
+
 ```
 Enhancement-N/Nombre-de-la-issue
 ```
