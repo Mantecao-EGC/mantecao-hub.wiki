@@ -15,7 +15,12 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Albalat Ortiz, Samuel](https://github.com/samalbalat) | 14 | 26 | 363 | ZZ | 9 | Filtros avanzados para datasets 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
+
+Puede comprobarse las LoC [aquí](https://github.com/Mantecao-EGC/mantecao-hub/graphs/contributors)
+Puede comprobarse las Issues [aquí](https://github.com/orgs/Mantecao-EGC/projects/1/views/3)
+Las horas se puede comprobar con el campo "estimate" de las "issues" visibles en la vista anteriormente indicada, considerando que la estimación siempre se hace a la alza
+Los Tests realizados se peuden comprobar en los commits individuales de cada miembro en el primer link que incluimos bajo commits, todos están relacionadaos con una issue propia con el prefijo "feat(test)"
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Horas: número de horas empleadas en el proyecto
