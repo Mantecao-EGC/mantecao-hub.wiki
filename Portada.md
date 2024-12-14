@@ -16,6 +16,3 @@
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/Mantecao-EGC/mantecao-hub)
 * [Sistema desplegado (Render)](https://mantecao-hub.onrender.com/)
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org)
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org)
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org)
