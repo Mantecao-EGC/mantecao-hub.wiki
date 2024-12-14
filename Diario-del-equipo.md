@@ -17,7 +17,9 @@
 * Total de tiempo empleado en reuniones presenciales: 1h 30min
 * Total de tiempo empleado en reuniones virtuales: 0
 
-Nota*La escasez de reuniones formales se debe a que la mayoría de la comunicación que ha sido necesaria ha sido relativamente trivial a nivel de errores puntuales con las dependencias, o el entorno y realmente no han sido reuniones en las que se tratase materia del proyecto propiamente dicho gracias a que la creación de las issues ha sido bastante clara, y la mayoría de decisiones se han tomado a nivel personal de cada individuo con su WI, preguntando al profesor por su implementación
+Nota*:
+
+La escasez de reuniones formales se debe a que la mayoría de la comunicación que ha sido necesaria ha sido relativamente trivial a nivel de errores puntuales con las dependencias, o el entorno y realmente no han sido reuniones en las que se tratase materia del proyecto propiamente dicho gracias a que la creación de las issues ha sido bastante clara, y la mayoría de decisiones se han tomado a nivel personal de cada individuo con su WI, preguntando al profesor por su implementación
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2024-01
