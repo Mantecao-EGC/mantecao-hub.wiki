@@ -23,7 +23,7 @@ Las issues asignadas a cada miembro pueden consultarse [aquí](https://github.co
 
 ## Resumen ejecutivo
 
-El proyecto "Mantecao-Hub" se presenta como un sistema integral de gestión y análisis diseñado para trabajar con modelos en formato UVL (Universal Variability Language). Este lenguaje es ampliamente utilizado en la modelización y análisis de sistemas configurables, proporcionando una base sólida para manejar la variabilidad en productos y servicios tecnológicos. Puedes consultar más información sobre ello en este [[enlace](https://universal-variability-language.github.io/)](https://universal-variability-language.github.io).
+El proyecto "Mantecao-Hub" se presenta como un sistema integral de gestión y análisis diseñado para trabajar con modelos en formato UVL (Universal Variability Language). Este lenguaje es ampliamente utilizado en la modelización y análisis de sistemas configurables, proporcionando una base sólida para manejar la variabilidad en productos y servicios tecnológicos. Puedes consultar más información sobre ello en este [enlace](https://universal-variability-language.github.io/).
 
 Derivado del proyecto original "UVLHub", desarrollado por DiversoLab, este repositorio **fork** busca ampliar las funcionalidades existentes mientras mantiene un compromiso con la filosofía de ciencia abierta, promoviendo la colaboración y accesibilidad.
 
