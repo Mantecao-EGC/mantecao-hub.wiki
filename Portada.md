@@ -2,7 +2,7 @@
 * Grupo 2
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
-## Miembros del equipo: escala de 1 al 10 con el esfuerzo hecho en el proyecto (10 mayor implicación, 1 menor implicación)
+## Miembros del equipo:
 
 | Miembro | Implicación |
 | ------------- | ------------- |
