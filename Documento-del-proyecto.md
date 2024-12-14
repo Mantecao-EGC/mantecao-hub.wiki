@@ -12,7 +12,7 @@ Tenga en cuenta los siguientes comentarios generales:
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Albalat Ortiz, Samuel](https://github.com/samalbalat) | 14 | 26 | 363 | ZZ | 9 | Filtros avanzados para datasets 
+[Albalat Ortiz, Samuel](https://github.com/samalbalat) | 14 | 26 | 363 | ZZ | 8 | Filtros avanzados para datasets 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
