@@ -1,5 +1,5 @@
 # Nombre del proyecto: mantecao-hub-1
-* grupo 2
+* Grupo 2
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo: 
