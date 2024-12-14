@@ -2,12 +2,13 @@
 * grupo 2
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
-## Miembros del grupo (en orden alfabético según apellido): 
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-* [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+## Miembros del grupo: 
+* [Albalat Ortiz, Samuel](https://github.com/samalbalat)
+* [Alcántara Bernal, Pablo](https://github.com/pabalcber)
+* [García Chavero, Adrián](https://github.com/adrgarcha)
+* [Hidalgo Rodríguez, Álvaro](https://github.com/alvhidrod)
+* [Jiménez Adorna, Nerea](https://github.com/nerjimado)
+* [Rosado Raya, Santiago](https://github.com/Sangros02)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones: TR
