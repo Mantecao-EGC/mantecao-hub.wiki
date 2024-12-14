@@ -41,6 +41,8 @@ Flamapy, una de las herramientas clave integradas en el sistema, juega un papel 
 
 La colaboración y el trabajo en equipo han sido fundamentales para el éxito del proyecto. Mediante la utilización de GitHub como plataforma central, los miembros del equipo pueden colaborar de manera eficiente, gestionando tareas a través de *Issues* y *Pull Requests*. Además, se crean proyectos ricos que permiten priorizar, estimar tiempos y organizar lapsos de trabajo de cada *issue*, separando el desarrollo de las correcciones, entre otros aspectos.
 
+---
+
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
