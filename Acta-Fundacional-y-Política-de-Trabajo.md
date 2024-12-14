@@ -1,5 +1,3 @@
-# EGC - mantecao-hub
-
 ## Historial de versiones
 | Nombre de la versión | Cambios |
 |-------------------------|-------------------------|
