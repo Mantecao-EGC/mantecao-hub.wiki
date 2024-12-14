@@ -21,14 +21,6 @@ Las adiciones de cada miembro al proyecto pueden identificarse [aquí](https://g
 
 Las issues asignadas a cada miembro pueden consultarse [aquí](https://github.com/orgs/Mantecao-EGC/projects/1/views/3), las horas se puede comprobar con el campo "estimate" de las "issues" visibles en la vista anteriormente indicada, considerando que la estimación siempre se hace a la alza
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
-  * Horas: número de horas empleadas en el proyecto
-  * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-  * Test: solo contar los test realizados por el equipo nuevos
-  * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-  * Work Item: principal WI del que se ha hecho cargo el miembro del proyecto
-
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
