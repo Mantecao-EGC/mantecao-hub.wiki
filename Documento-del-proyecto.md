@@ -13,7 +13,7 @@ Tenga en cuenta los siguientes comentarios generales:
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Albalat Ortiz, Samuel](https://github.com/samalbalat) | 18 | 26 | 363 | ZZ | 8 | Filtros avanzados para datasets 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[García Chavero, Adrián](https://github.com/adrgarcha) | 25 | 21 | 1572 | 17 | 12 | Fakenodo, Mejor interfaz de usuario, Mejor motor de búsqueda 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 
@@ -49,7 +49,7 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo (800 palabras aproximadamente) - Adrian
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
 ### Ejercicio de propuesta de cambio
