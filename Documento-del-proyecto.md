@@ -49,8 +49,194 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-### Entorno de desarrollo (800 palabras aproximadamente) - Adrian
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+## Entorno de desarrollo
+
+El entorno de desarrollo es un componente crucial para asegurar que todos los colaboradores del proyecto puedan trabajar de manera eficiente y consistente. En este caso, se han utilizado herramientas y configuraciones adaptadas para un sistema basado en Python y desplegado en sistemas Linux, particularmente Ubuntu 22.04 LTS o versiones superiores. A continuación, se detallan las especificaciones y los pasos necesarios para configurar el entorno de desarrollo.
+
+#### Especificaciones del Entorno de Desarrollo
+
+1. **Lenguaje de Programación**:
+
+   - **Python**: Se recomienda Python 3.12 o superior para asegurar compatibilidad con las dependencias utilizadas.
+   - Se empleó un entorno virtual de Python para aislar las dependencias del proyecto y evitar conflictos con otros entornos o proyectos.
+
+2. **Sistema Operativo**:
+
+   - Este proyecto está diseñado y probado exclusivamente para Ubuntu 22.04 LTS o versiones superiores.
+   - Se asume que el sistema operativo está actualizado para garantizar la compatibilidad y seguridad del entorno.
+
+3. **Base de Datos**:
+
+   - **MariaDB**: Se utiliza esta base de datos relacional para gestionar la información. Se incluyen configuraciones de seguridad y creación de usuarios específicos para el sistema.
+
+4. **Dependencias**:
+
+   - Todas las dependencias de Python se gestionan a través de un archivo `requirements.txt`.
+   - Adicionalmente, se instala Rosemary CLI para facilitar el desarrollo.
+
+5. **Framework de Desarrollo**:
+
+   - **Flask**: Se utiliza para construir la aplicación web.
+   - Incluye soporte para migraciones de base de datos y datos de prueba para un desarrollo más rápido.
+
+#### Configuración del Sistema y Entorno
+
+1. **Actualizar el sistema**: Antes de comenzar, es fundamental tener un sistema actualizado:
+
+   ```bash
+   sudo apt update -y
+   sudo apt upgrade -y
+   ```
+
+2. **Clonar el repositorio del proyecto**: Puedes clonar el repositorio usando SSH (recomendado) o HTTPS:
+
+   ```bash
+   git clone git@github.com:Mantecao-EGC/mantecao-hub.git
+   cd mantecao-hub
+   ```
+
+3. **Instalar MariaDB**: MariaDB está disponible en los repositorios oficiales de Ubuntu y se instala mediante `apt`:
+
+   ```bash
+   sudo apt install mariadb-server -y
+   sudo systemctl start mariadb
+   ```
+
+   Tras instalar MariaDB, es necesario realizar configuraciones iniciales para asegurar la base de datos:
+
+   ```bash
+   sudo mysql_secure_installation
+   ```
+
+   Ingresa los valores recomendados indicados para que la instalación funcione correctamente:
+
+   ```bash
+   - Enter current password for root (enter for none): (enter)
+   - Switch to unix_socket authentication [Y/n]: `y`
+   - Change the root password? [Y/n]: `y`
+       - New password: `uvlhubdb_root_password`
+       - Re-enter new password: `uvlhubdb_root_password`
+   - Remove anonymous users? [Y/n]: `y`
+   - Disallow root login remotely? [Y/n]: `y` 
+   - Remove test database and access to it? [Y/n]: `y`
+   - Reload privilege tables now? [Y/n] : `y`
+   ```
+
+   Posteriormente, crea las bases de datos y usuarios necesarios:
+
+   ```sql
+   sudo mysql -u root -p
+   CREATE DATABASE uvlhubdb;
+   CREATE DATABASE uvlhubdb_test;
+   CREATE USER 'uvlhubdb_user'@'localhost' IDENTIFIED BY 'uvlhubdb_password';
+   GRANT ALL PRIVILEGES ON uvlhubdb.* TO 'uvlhubdb_user'@'localhost';
+   GRANT ALL PRIVILEGES ON uvlhubdb_test.* TO 'uvlhubdb_user'@'localhost';
+   FLUSH PRIVILEGES;
+   EXIT;
+   ```
+
+4. **Configurar variables de entorno**: Copia el archivo de plantilla y ajusta las variables de entorno si fuera necesario:
+
+   ```bash
+   cp .env.local.example .env
+   ```
+
+5. **Ignorar el módulo de webhook**: En entornos de desarrollo, el módulo de webhook puede causar conflictos. Añádelo al archivo `.moduleignore`:
+
+   ```bash
+   echo "webhook" > .moduleignore
+   ```
+
+6. **Instalar dependencias de Python**: Primero, instala un entorno virtual y actívalo:
+
+   ```bash
+   sudo apt install python3.12-venv
+   python3.12 -m venv venv
+   source venv/bin/activate
+   ```
+
+   Luego, instala las dependencias:
+
+   ```bash
+   pip install --upgrade pip
+   pip install -r requirements.txt
+   ```
+
+   Para instalar Rosemary CLI:
+
+   ```bash
+   pip install -e ./
+   rosemary
+   ```
+
+7. **Aplicar migraciones y popular la base de datos**:
+
+   ```bash
+   flask db upgrade
+   rosemary db:seed
+   ```
+
+8. **Iniciar el servidor de desarrollo**:
+
+   ```bash
+   flask run --host=0.0.0.0 --reload --debug
+   ```
+
+   Si todo funciona correctamente, la aplicación estará disponible en [http://localhost:5000](http://localhost:5000).
+
+### Despliegue con Docker
+
+Para simplificar el despliegue y asegurarse de que todos los desarrolladores tienen un entorno uniforme, se puede usar Docker. A continuación, se detalla cómo configurar y ejecutar el entorno utilizando contenedores Docker.
+
+#### Requisitos Previos
+
+- Docker y Docker Compose deben estar instalados en la máquina donde se realizará el despliegue.
+
+#### Configuración del Entorno
+
+1. **Establecer archivos de entorno**: Copia el archivo de plantilla `.env.docker.example` al archivo `.env` que se usará para definir las variables de entorno:
+
+   ```bash
+   cp .env.docker.example .env
+   ```
+
+2. **Ejecutar los contenedores**: Para iniciar los contenedores en modo desarrollo, usa el archivo `docker-compose.dev.yml` ubicado en el directorio `docker`. El comando se ejecutará en segundo plano utilizando la opción `-d`:
+
+   ```bash
+   docker compose -f docker/docker-compose.dev.yml up -d
+   ```
+
+3. **Verificar los contenedores en ejecución**: Asegúrate de que los contenedores están funcionando correctamente con el siguiente comando:
+
+   ```bash
+   docker ps
+   ```
+
+   Si todo funciona correctamente, la aplicación estará disponible en [http://localhost](http://localhost).
+
+#### Detener los Contenedores
+
+1. **Detener los contenedores**: Usa el mismo archivo `docker-compose.dev.yml` para detener los contenedores:
+
+   ```bash
+   docker compose -f docker/docker-compose.dev.yml down
+   ```
+
+2. **Eliminar también los volúmenes**: Para detener los contenedores y eliminar los volúmenes (por ejemplo, para reiniciar MariaDB con una configuración limpia):
+
+   ```bash
+   docker compose -f docker/docker-compose.dev.yml down -v
+   ```
+
+#### Recargar la Configuración
+
+   Si se modifica algún archivo `Dockerfile` o `docker-compose.*.yml`, es necesario reconstruir las imágenes utilizando el flag `--build`:
+
+   ```bash
+      docker compose -f docker/docker-compose.dev.yml up -d --build
+   ```
+
+---
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
