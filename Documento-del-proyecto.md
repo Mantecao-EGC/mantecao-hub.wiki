@@ -259,3 +259,5 @@ Uno de los principales desafíos que hemos enfrentado durante la implementación
 
 * Mejor descripción de los Work Items:
 Al inicio de la asignatura y del proyecto, nos encontramos con dificultades relacionadas con la definición escueta y poco detallada de algunos Work Items. La falta de claridad en estas descripciones generó confusión sobre el verdadero alcance y los objetivos específicos de algunas tareas. Esto provocó numerosas consultas al profesor para comprender exactamente qué se esperaba de nosotros en algunos Work Item. Sugerimos que, en cursos futuros, se proporcionen descripciones más detalladas y precisas de los Work Items, incluyendo ejemplos claros o criterios de aceptación, de modo que los estudiantes puedan comprender de inmediato el trabajo requerido y gestionar mejor su tiempo.
+
+Estas propuestas tienen como objetivo optimizar la experiencia del curso, garantizar un desarrollo más eficiente y, en última instancia, mejorar el aprendizaje de todos los estudiantes.
