@@ -354,8 +354,23 @@ Para simplificar el despliegue y asegurarse de que todos los desarrolladores tie
 
 ---
 
-### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+## Ejercicio de propuesta de cambio
+
+### Descripción
+
+En el perfil de usuario, sustituir el texto "Developer Account" por un icono de etiqueta HTML (< />) ubicado junto al título del perfil. Idealmente al hacer hover sobre el icono, aparecerá un tooltip con la descripción "Developer Account". Los detalles son los siguientes:
+
+* Icono: Un símbolo < /> representando un tag HTML, que es reconocible y visualmente más limpio que un texto.
+* Tooltip: Al posicionar el cursor sobre el icono, se mostrará una pequeña caja flotante con el texto "Developer Account" para mantener la claridad funcional.
+* Ventajas: Mejora la interfaz visual al reducir la cantidad de texto y otorga una apariencia más moderna, mientras mantiene la información accesible de forma intuitiva.
+
+### Evolución y Gestión de la Tarea
+
+1. Se crea una nueva issue usando la plantilla proporcionando, indicando que se trata de un "Enhancement", ya que no es una tarea troncal del proyecto, junto con una descripción y tareas a realizar para su implementación.
+2. Se asignan las personas encargadas, se le proporciona una etiqueta dependiendo del cambio, se agrega al tablero del equipo junto con sus propiedades, y se crea la rama correspondiente.
+3. Una vez creada la rama, se realiza el trabajo de implementación sobre esa rama.
+4. Al finalizar la tarea, se crea una Pull Request hacia la rama "main" del repositorio, en la cual se detallan los cambios realizados y los casos de uso a seguir para probar dichos cambios. De esta forma, se consigue que el proceso de revisión sea mucho más ágil.
+5. Si los cambios han pasado todos los checks de los workflows y la revisión ha sido positiva, los cambios se unen con la rama "main" del repositorio. Dichos cambios se despliegan automáticamente en Render, consiguiendo una mejora y despliegue continuo del proyecto.
 
 ### Conclusiones y trabajo futuro
 El desarrollo del proyecto 'UVLHub' ha sido una experiencia profundamente enriquecedora a nivel académico y personal. Nos ha permitido adquirir habilidades prácticas fundamentales para el ámbito profesional, especialmente en lo relacionado con la resolución de problemas y la adaptación a proyectos ya iniciados. A lo largo de esta experiencia, hemos enfrentado desafíos que nos han impulsado a pensar de manera crítica y a implementar soluciones efectivas.
