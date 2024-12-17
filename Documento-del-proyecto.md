@@ -16,7 +16,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [García Chavero, Adrián](https://github.com/adrgarcha) | 25 | 21 | 1572 | 17 | 12 | Fakenodo, Mejor interfaz de usuario, Mejor motor de búsqueda 
 [Jiménez Adorna, Nerea](https://github.com/nerjimado) | 16 | 12 | 282 | 6 | 10 | Filtros avanzados para datasets
 [Hidalgo Rodríguez , Álvaro](https://github.com/alvhidrod) | 18 | 17 | 378 | 6 | 10 | Busqueda de modelos avanzado
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Rosado Raya, Santiago](https://github.com/sangros02) | 16 | 14 | 317 | 11 | 9 | View user profile,  Mejor motor de búsqueda, Fakenodo
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 
 Las adiciones de cada miembro al proyecto pueden identificarse [aquí](https://github.com/Mantecao-EGC/mantecao-hub/graphs/contributors), los tests realizados se pueden comprobar en los commits individuales de cada miembro en el primer link que incluimos en commits de cada contribuidor, todos tienen como comienzo de titulo "feat(test)" o en su defecto incluyen la palabra "testing"
