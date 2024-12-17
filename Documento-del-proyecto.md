@@ -49,7 +49,107 @@ La colaboración y el trabajo en equipo han sido fundamentales para el éxito de
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+El proceso de desarrollo que seguimos está diseñado para garantizar que los cambios se implementen de manera estructurada, eficiente y con un alto nivel de calidad. A continuación describimos cómo manejamos los cambios desde su solicitud inicial hasta su despliegue en producción, destacando las herramientas utilizadas en cada etapa y proporcionando un ejemplo práctico de implementación de un cambio.
+
+---
+
+#### Etapas del Proceso de Desarrollo
+
+##### 1. Recepción de la Petición de Cambio
+- Usamos un tablero Kanban en **GitHub Projects** para registrar las solicitudes de cambio.
+- Las peticiones se crean como issues en el estado "Backlog", donde se documenta inicialmente la solicitud.
+
+##### 2. Documentación y Priorización
+- Se utiliza una plantilla estándar para documentar las peticiones. Esta plantilla incluye:
+  - **Objetivo del cambio**: ¿Qué problema resuelve o qué funcionalidad añade?
+  - **Detalles funcionales**: Especificaciones técnicas y funcionales.
+  - **Dependencias**: Requisitos previos o integraciones necesarias.
+  - **Resultados esperados**: Qué se espera lograr con el cambio.
+- Las issues se etiquetan como "bugfix", "feature" o "enhancement" para facilitar su clasificación.
+- Se realiza una estimación de esfuerzo en horas y se asigna una prioridad basada en criterios como impacto en el usuario final y urgencia del cambio.
+- Se asigna la issue a un milestone, manteniendo su alineación con los objetivos del proyecto.
+
+##### 3. Preparación
+- Las issues priorizadas se mueven al estado "Preparado".
+- Se asignan al menos dos desarrolladores responsables (excepto en casos excepcionales). 
+
+##### 4. Implementación
+- Se crea una rama derivada de la rama principal (`main`) siguiendo la convención: `Feat-N/Nombre-de-la-issue`.
+- Los desarrolladores trabajan en esta rama aplicando las siguientes prácticas:
+  - Realización de pruebas locales.
+  - Validación de requisitos funcionales.
+  - Documentación de los cambios realizados.
+- El progreso se actualiza regularmente en la issue correspondiente.
+
+##### 5. Revisión y Validación
+- Al finalizar el desarrollo, la rama pasa al estado "En Revisión".
+- Se crea una Pull Request (PR) hacia `main`, asegurando:
+  - Ejecución de workflows automáticos: pruebas unitarias, linting, etc.
+  - Asignación de reviewers y responsables.
+- Se resuelven posibles conflictos con la rama `main` antes de proceder a la integración.
+- Al menos un revisor aprueba los cambios antes de la integración.
+
+##### 6. Integración y Despliegue
+- Los cambios aprobados se fusionan en `main`. Esto desencadena los siguientes procesos:
+  - Validación adicional mediante workflows automáticos.
+  - Despliegue continuo en **Render** para entornos de producción.
+  - Publicación de imágenes en **DockerHub** para despliegue en entornos administrados por operaciones.
+- En caso de errores en producción, se activa un rollback inmediato mediante nuestros procesos automatizados.
+
+---
+
+#### Ejemplo de Implementación de un Cambio
+
+##### Solicitud
+**Cambio Propuesto**: Añadir funcionalidad de recuperación de contraseña para usuarios.
+
+##### 1. Recepción y Creación del Draft
+- Un stakeholder solicita la funcionalidad. Se crea una issue en el tablero "Backlog" describiendo:
+  - **Objetivo**: Permitir a los usuarios recuperar su contraseña mediante un enlace enviado por correo electrónico.
+  - **Detalles**: Implementar un endpoint REST que genere un token único y un sistema de notificación por correo.
+  - **Dependencias**: Verificar la integración con el servicio de correo configurado en el backend.
+
+##### 2. Priorización y Estimación
+- La funcionalidad se clasifica como "feature" y se le asigna una prioridad media.
+- Se estima un esfuerzo de 8 horas: 4 para backend y 4 para frontend.
+- Se asigna al milestone "v1.2.0".
+
+##### 3. Preparación
+- La issue se mueve al estado "Preparado" y se asigna a dos desarrolladores.
+
+##### 4. Implementación
+- Se crea la rama `Feat-5/Password-Recovery`.
+- **Backend**:
+  - Desarrollo de un endpoint REST que genere y valide tokens únicos.
+  - Configuración del servicio de correo para enviar el enlace de recuperación.
+- **Frontend**:
+  - Diseño de una página para que los usuarios ingresen su nueva contraseña.
+- **Pruebas**:
+  - Unitarias: Validación de la lógica del token.
+  - Funcionales: Pruebas de extremo a extremo para el flujo de recuperación.
+- **Documentación**:
+  - Actualización de la API pública.
+  - Inclusión de la funcionalidad en las guías de usuario.
+
+##### 5. Revisión
+- Se crea una Pull Request hacia `main`.
+- **Validación**:
+  - Ejecución de workflows automáticos.
+  - Revisión de código por un revisor asignado.
+  - Resolución de conflictos menores con la rama `main`.
+- La Pull Request es aprobada por el revisor.
+
+##### 6. Integración y Despliegue
+- La rama se fusiona en `main`.
+- **Workflows automáticos**:
+  - Validación sintáctica y pruebas funcionales.
+  - Despliegue en **Render** para entornos de producción.
+  - Publicación de la imagen en **DockerHub**.
+- **Rollback**: En caso de fallos críticos en producción, el sistema permite un rollback inmediato.
+
+---
+
+Este enfoque estructurado asegura la entrega eficiente y de alta calidad de los cambios, minimizando riesgos y promoviendo la colaboración entre los equipos de desarrollo y operaciones.
 
 ## Entorno de desarrollo
 
