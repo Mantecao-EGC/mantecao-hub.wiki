@@ -251,6 +251,7 @@ La integración continua nos ha permitido detectar y corregir errores de forma t
 Gracias a estas prácticas, hemos podido mantener un proceso de trabajo estructurado y eficiente, donde cada integrante del equipo sabe qué debe realizar y cómo sus aportaciones se integran en el proyecto global. La combinación de estándares, procesos establecidos y la automatización del flujo de trabajo ha sido fundamental para optimizar nuestro tiempo, mejorar la calidad del producto final y garantizar la estabilidad de nuestro entorno de desarrollo en todo momento.
 
 **Mejoras para cursos futuros:**
+
 Como equipo, nos gustaría proponer algunas mejoras basadas en nuestra experiencia con el proyecto, con el objetivo de facilitar el proceso de aprendizaje y optimizar el desarrollo de trabajos similares en cursos futuros:
 
 * Uso de Selenium y configuración del navegador:
