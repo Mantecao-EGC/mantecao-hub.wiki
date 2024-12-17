@@ -355,7 +355,9 @@ En el perfil de usuario, sustituir el texto "Developer Account" por un icono de 
 4. Al finalizar la tarea, se crea una Pull Request hacia la rama "main" del repositorio, en la cual se detallan los cambios realizados y los casos de uso a seguir para probar dichos cambios. De esta forma, se consigue que el proceso de revisión sea mucho más ágil.
 5. Si los cambios han pasado todos los checks de los workflows y la revisión ha sido positiva, los cambios se unen con la rama "main" del repositorio. Dichos cambios se despliegan automáticamente en Render, consiguiendo una mejora y despliegue continuo del proyecto.
 
-### Conclusiones y trabajo futuro
+---
+
+## Conclusiones y trabajo futuro
 El desarrollo del proyecto 'UVLHub' ha sido una experiencia profundamente enriquecedora a nivel académico y personal. Nos ha permitido adquirir habilidades prácticas fundamentales para el ámbito profesional, especialmente en lo relacionado con la resolución de problemas y la adaptación a proyectos ya iniciados. A lo largo de esta experiencia, hemos enfrentado desafíos que nos han impulsado a pensar de manera crítica y a implementar soluciones efectivas.
 
 Uno de los aspectos más relevantes del proyecto ha sido nuestra capacidad para integrarnos en un código preexistente, entendiendo su estructura y funcionamiento, lo que nos ha facilitado la identificación de problemas y la implementación de mejoras. Esta habilidad es sumamente valiosa en el mercado laboral actual, donde muchas veces es necesario adaptarse a proyectos en curso y trabajar en colaboración con otros desarrolladores.
