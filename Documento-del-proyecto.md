@@ -57,7 +57,7 @@ El proceso de desarrollo que seguimos está diseñado para garantizar que los ca
 
 ##### 1. Recepción de la Petición de Cambio
 - Usamos un tablero Kanban en **GitHub Projects** para registrar las solicitudes de cambio.
-- Las peticiones se crean como issues en el estado "Backlog", donde se documenta inicialmente la solicitud.
+- Las peticiones se crean como drafts en el estado "Backlog", donde se documenta inicialmente la solicitud.
 
 ##### 2. Documentación y Priorización
 - Se utiliza una plantilla estándar para documentar las peticiones. Esta plantilla incluye:
@@ -111,7 +111,7 @@ El proceso de desarrollo que seguimos está diseñado para garantizar que los ca
 
 ##### 2. Priorización y Estimación
 - La funcionalidad se clasifica como "feature" y se le asigna una prioridad media.
-- Se estima un esfuerzo de 8 horas: 4 para backend y 4 para frontend.
+- Se estima un esfuerzo de 8 horas aproximadamente.
 - Se asigna al milestone "v1.2.0".
 
 ##### 3. Preparación
