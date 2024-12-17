@@ -12,7 +12,7 @@ Tenga en cuenta los siguientes comentarios generales:
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Albalat Ortiz, Samuel](https://github.com/samalbalat) | 25 | 37 | 750 | 13 | 13 | Filtros avanzados para datasets, Cuentas de desarrollador 
+[Albalat Ortiz, Samuel](https://github.com/samalbalat) | 25 | 41 | 927 | 13 | 13 | Filtros avanzados para datasets, Cuentas de desarrollador 
 [García Chavero, Adrián](https://github.com/adrgarcha) | 25 | 21 | 1572 | 17 | 12 | Fakenodo, Mejor interfaz de usuario, Mejor motor de búsqueda 
 [Jiménez Adorna, Nerea](https://github.com/nerjimado) | 16 | 12 | 282 | 6 | 10 | Filtros avanzados para datasets, Cuentas de desarrollador
 [Hidalgo Rodríguez , Álvaro](https://github.com/alvhidrod) | 18 | 17 | 378 | 6 | 10 | Busqueda de modelos avanzado
