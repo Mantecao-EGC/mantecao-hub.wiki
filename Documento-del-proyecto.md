@@ -8,8 +8,6 @@ Tenga en cuenta los siguientes comentarios generales:
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Albalat Ortiz, Samuel](https://github.com/samalbalat) | 25 | 41 | 927 | 13 | 13 | Filtros avanzados para datasets, Cuentas de desarrollador 
