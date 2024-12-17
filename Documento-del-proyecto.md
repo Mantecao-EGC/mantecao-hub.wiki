@@ -245,9 +245,12 @@ Se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 ### Conclusiones y trabajo futuro
 El desarrollo del proyecto 'UVLHub' ha sido una experiencia profundamente enriquecedora a nivel académico y personal. Nos ha permitido adquirir habilidades prácticas fundamentales para el ámbito profesional, especialmente en lo relacionado con la resolución de problemas y la adaptación a proyectos ya iniciados. A lo largo de esta experiencia, hemos enfrentado desafíos que nos han impulsado a pensar de manera crítica y a implementar soluciones efectivas.
+
 Uno de los aspectos más relevantes del proyecto ha sido nuestra capacidad para integrarnos en un código preexistente, entendiendo su estructura y funcionamiento, lo que nos ha facilitado la identificación de problemas y la implementación de mejoras. Esta habilidad es sumamente valiosa en el mercado laboral actual, donde muchas veces es necesario adaptarse a proyectos en curso y trabajar en colaboración con otros desarrolladores.
+
 Hemos aprendido a organizar un proceso de desarrollo estructurado y con estándares bien definidos, lo que nos ha permitido establecer normas y procesos claros que facilitan el flujo de trabajo. En particular, hemos implementado prácticas de despliegue e integración continua (CI/CD), una metodología que ha sido clave para garantizar que las nuevas funcionalidades y mejoras se integren de manera gradual y controlada.
 La integración continua nos ha permitido detectar y corregir errores de forma temprana, ya que los cambios en el código se prueban y validan automáticamente. A su vez, el despliegue continuo nos ha ofrecido la posibilidad de contar con una versión funcional del proyecto en todo momento, lo que resulta especialmente útil para realizar pruebas y demostrar avances de manera ordenada y progresiva.
+
 Gracias a estas prácticas, hemos podido mantener un proceso de trabajo estructurado y eficiente, donde cada integrante del equipo sabe qué debe realizar y cómo sus aportaciones se integran en el proyecto global. La combinación de estándares, procesos establecidos y la automatización del flujo de trabajo ha sido fundamental para optimizar nuestro tiempo, mejorar la calidad del producto final y garantizar la estabilidad de nuestro entorno de desarrollo en todo momento.
 
 **Mejoras para cursos futuros:**
