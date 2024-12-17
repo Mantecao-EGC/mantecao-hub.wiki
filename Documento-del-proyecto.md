@@ -201,14 +201,17 @@ Para simplificar el despliegue y asegurarse de que todos los desarrolladores tie
    ```bash
    cp .env.docker.example .env
    ```
-
-2. **Ejecutar los contenedores**: Para iniciar los contenedores en modo desarrollo, usa el archivo `docker-compose.dev.yml` ubicado en el directorio `docker`. El comando se ejecutará en segundo plano utilizando la opción `-d`:
+2. **Parar el servicio de SQL en caso de que esté activo**: Ejecuta el comando  y en caso de querer volver a usar flask se debe cambiar el "stop" por "start"
+   ```bash
+   sudo systemctl stop mysql
+   ```
+3. **Ejecutar los contenedores**: Para iniciar los contenedores en modo desarrollo, usa el archivo `docker-compose.dev.yml` ubicado en el directorio `docker`. El comando se ejecutará en segundo plano utilizando la opción `-d`:
 
    ```bash
    docker compose -f docker/docker-compose.dev.yml up -d
    ```
 
-3. **Verificar los contenedores en ejecución**: Asegúrate de que los contenedores están funcionando correctamente con el siguiente comando:
+4. **Verificar los contenedores en ejecución**: Asegúrate de que los contenedores están funcionando correctamente con el siguiente comando:
 
    ```bash
    docker ps
