@@ -15,7 +15,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item|
 [Albalat Ortiz, Samuel](https://github.com/samalbalat) | 18 | 26 | 363 | ZZ | 8 | Filtros avanzados para datasets 
 [García Chavero, Adrián](https://github.com/adrgarcha) | 25 | 21 | 1572 | 17 | 12 | Fakenodo, Mejor interfaz de usuario, Mejor motor de búsqueda 
 [Jiménez Adorna, Nerea](https://github.com/nerjimado) | 16 | 12 | 282 | 6 | 10 | Filtros avanzados para datasets
-[Hidalgo Rodríguez , Álvaro](https://github.com/alvhidrod) | 18 | 17 | 359 | 6 | 10 | Remember me y Busqueda de modelos avanzada
+[Hidalgo Rodríguez , Álvaro](https://github.com/alvhidrod) | 18 | 17 | 378 | 6 | 10 | Remember me y Busqueda de modelos avanzada
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve
 
