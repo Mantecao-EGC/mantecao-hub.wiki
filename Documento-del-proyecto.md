@@ -67,100 +67,83 @@ El proceso de desarrollo que seguimos está diseñado para garantizar que los ca
 #### Etapas del Proceso de Desarrollo
 
 ##### 1. Recepción de la Petición de Cambio
-- Usamos un tablero Kanban en **GitHub Projects** para registrar las solicitudes de cambio.
-- Las peticiones se crean como drafts en el estado "Backlog", donde se documenta inicialmente la solicitud.
-
+- Usamos un tablero Kanban en **GitHub Projects** para registrar las solicitudes de cambio. Uno de los miembros del grupo crea el draft para documentarla y así facilitar la posterior realización de la tarea.
 ##### 2. Documentación y Priorización
+- Las peticiones se crean como drafts en el estado "Backlog", donde se documenta inicialmente la solicitud.
+  - Le añadimos la tag apropiada.
+  - Le asignamos la prioridad que se recomiende dada la feat.
+  - Le asignamos una estimación en horas por asignado, siempre a la alza, valorando el esfuerzo aproximado dependiendo de la tarea, y se asigna una prioridad basada en criterios como impacto en el usuario final y urgencia del cambio.
+  - Le asignamos su milestone correspondiente, manteniendo su alineación con los objetivos del proyecto.
 - Se utiliza una plantilla estándar para documentar las peticiones. Esta plantilla incluye:
-  - **Objetivo del cambio**: ¿Qué problema resuelve o qué funcionalidad añade?
-  - **Detalles funcionales**: Especificaciones técnicas y funcionales.
-  - **Dependencias**: Requisitos previos o integraciones necesarias.
-  - **Resultados esperados**: Qué se espera lograr con el cambio.
-- Las issues se etiquetan como "bugfix", "feature" o "enhancement" para facilitar su clasificación.
-- Se realiza una estimación de esfuerzo en horas y se asigna una prioridad basada en criterios como impacto en el usuario final y urgencia del cambio.
-- Se asigna la issue a un milestone, manteniendo su alineación con los objetivos del proyecto.
-
+   - Título: ⭐️ feat: <"nombre de la feat">
+  - Descripción: Se crearán al menos 3 apartados:
+    - Descripción General (obligatorio): Se ha de indicar una breve descripción de lo que trata.
+    - Detalles (Obligatorio): Se realiza una descripción más exacta de la feature
+        - Listado de módulos (opcional): Se han de listar los módulos de la apliación que se han de alterar como una lista de cuadrículas
+    - Orientación (opcional): Si se puede incluir una orientación breve de como afrontar la issue
+    - Política de Ítems (Obligatorio): Se incluirá una casilla que verifique que la issue cumple con la política
+- Las issues se etiquetan como "bug", “fix”, "feature", “documentation” o "enhancement” para facilitar su clasificación, dependiendo de su naturaleza.
 ##### 3. Preparación
-- Las issues priorizadas se mueven al estado "Preparado".
-- Se asignan al menos dos desarrolladores responsables (excepto en casos excepcionales). 
-
+- Las issues priorizadas, o las que se han decidido priorizar, se mueven al estado "Preparado".
+- Se asignan al menos dos desarrolladores responsables, excepto en casos excepcionales donde la tarea es muy compleja. La prioridad es intentar evitar que haya uno solo.
 ##### 4. Implementación
 - Se crea una rama derivada de la rama principal (`main`) siguiendo la convención: `Feat-N/Nombre-de-la-issue`.
 - Los desarrolladores trabajan en esta rama aplicando las siguientes prácticas:
   - Realización de pruebas locales.
   - Validación de requisitos funcionales.
   - Documentación de los cambios realizados.
-- El progreso se actualiza regularmente en la issue correspondiente.
+ - El progreso se actualiza regularmente en la issue correspondiente. En el momento en el que los desarrolladores comienzan a trabajar en la issue, se asigna a “En proceso” en el tablero. 
 
 ##### 5. Revisión y Validación
 - Al finalizar el desarrollo, la rama pasa al estado "En Revisión".
 - Se crea una Pull Request (PR) hacia `main`, asegurando:
-  - Ejecución de workflows automáticos: pruebas unitarias, linting, etc.
-  - Asignación de reviewers y responsables.
-- Se resuelven posibles conflictos con la rama `main` antes de proceder a la integración.
-- Al menos un revisor aprueba los cambios antes de la integración.
+  - Ejecución de workflows automáticos, de los cuales nuestro proyecto tiene tres: Codacy, Docker, y el deploy a Render. 
+  - Asignación de reviewers y responsables. El reviewer debe dejar un comentario dejando constancia de que ha analizado los cambios y que todo funciona correctamente.
+- En el caso de que ocurra, se resuelven posibles conflictos con la rama `main` antes de proceder a la integración. Si se detectara un error, se abriría la issue pertinente en el tablero de fixes y bugs.
+- Al menos un revisor debe aprobar los cambios antes de la integración.
 
 ##### 6. Integración y Despliegue
 - Los cambios aprobados se fusionan en `main`. Esto desencadena los siguientes procesos:
-  - Validación adicional mediante workflows automáticos.
-  - Despliegue continuo en **Render** para entornos de producción.
-  - Publicación de imágenes en **DockerHub** para despliegue en entornos administrados por operaciones.
-- En caso de errores en producción, se activa un rollback inmediato mediante nuestros procesos automatizados.
-
+  - Validación adicional mediante los workflows automáticos de nuevo.
 ---
 
 #### Ejemplo de Implementación de un Cambio
 
 ##### Solicitud
-**Cambio Propuesto**: Añadir funcionalidad de recuperación de contraseña para usuarios.
-
+**Cambio Propuesto**: Añadir funcionalidad de poder registrarse como developer.
 ##### 1. Recepción y Creación del Draft
-- Un stakeholder solicita la funcionalidad. Se crea una issue en el tablero "Backlog" describiendo:
-  - **Objetivo**: Permitir a los usuarios recuperar su contraseña mediante un enlace enviado por correo electrónico.
-  - **Detalles**: Implementar un endpoint REST que genere un token único y un sistema de notificación por correo.
-  - **Dependencias**: Verificar la integración con el servicio de correo configurado en el backend.
-
+- Después de elegir los WI del proyecto, se crea un draft en el tablero "Backlog" describiendo:
+  - **Descripción y módulos**: Se ha de implementar un nuevo tipo de usuario, conocido como "Desarrollador", esto implica cambio en los siguientes módulos siguiendo la documentación indicada por la Wiki de EGC: Public, Auth, Profile.
+  - **Orientación**: El método de implementación recomendable al no tener que crear un nuevo módulo es crear un campo nuevo dentro de la entidad de los usarios que mediante un valor Boolean verifique que un usuario es developer o no
+Y luego compaginar el correcto funcionamiento del resto de módulos
 ##### 2. Priorización y Estimación
-- La funcionalidad se clasifica como "feature" y se le asigna una prioridad media.
-- Se estima un esfuerzo de 8 horas aproximadamente.
-- Se asigna al milestone "v1.2.0".
-
+- La funcionalidad se clasifica como "feature" y se le asigna una prioridad alta (P0).
+- Se estima un esfuerzo de 2 horas por persona aproximadamente.
+- Se asigna a Samuel Albalat Ortiz y a Nerea Jiménez Adorna.
+- Se asigna al milestone "M2".
 ##### 3. Preparación
-- La issue se mueve al estado "Preparado" y se asigna a dos desarrolladores.
-
+- La issue se mueve al estado "Preparado".
+- Se asigna a Samuel Albalat Ortiz y a Nerea Jiménez Adorna.
 ##### 4. Implementación
-- Se crea la rama `Feat-5/Password-Recovery`.
-- **Backend**:
-  - Desarrollo de un endpoint REST que genere y valide tokens únicos.
-  - Configuración del servicio de correo para enviar el enlace de recuperación.
-- **Frontend**:
-  - Diseño de una página para que los usuarios ingresen su nueva contraseña.
-- **Pruebas**:
-  - Unitarias: Validación de la lógica del token.
-  - Funcionales: Pruebas de extremo a extremo para el flujo de recuperación.
-- **Documentación**:
-  - Actualización de la API pública.
-  - Inclusión de la funcionalidad en las guías de usuario.
-
+- Se crea la rama `Feat-8/Registrarse_como_desarrollador`.
+- Se trabaja de modo que los dos desarrolladores se ponen de acuerdo en qué hacer, si trabajar haciendo “Pair Programming” o si van a trabajar por módulos de forma separada mientras se comunican. En este caso, se hizo “Pair Programming” al mismo tiempo que se hizo una repartición de commits. Se implementó la funcionalidad.
+- Se realizaron pruebas unitarias, de carga con Locust y de interfaz con Selenium, para comprobar el correcto funcionamiento de la implementación.
 ##### 5. Revisión
-- Se crea una Pull Request hacia `main`.
+- Se crea una Pull Request (Feat 8/registrarse como desarrollador #11) hacia `main`. 
 - **Validación**:
-  - Ejecución de workflows automáticos.
-  - Revisión de código por un revisor asignado.
-  - Resolución de conflictos menores con la rama `main`.
-- La Pull Request es aprobada por el revisor.
+  - Se ejecutan los workflows automáticos. No hay errores.
+  - Hubo una revisión de código por parte de un revisor asignado, en este caso Samuel Albalat Ortiz, que también estaba asignado a la tarea.
+- La Pull Request es aprobada tras ser revisada.
 
 ##### 6. Integración y Despliegue
 - La rama se fusiona en `main`.
 - **Workflows automáticos**:
-  - Validación sintáctica y pruebas funcionales.
+  - Validación con Codacy.
   - Despliegue en **Render** para entornos de producción.
-  - Publicación de la imagen en **DockerHub**.
-- **Rollback**: En caso de fallos críticos en producción, el sistema permite un rollback inmediato.
-
+  - Construcción de imagen con Docker.
 ---
-
 Este enfoque estructurado asegura la entrega eficiente y de alta calidad de los cambios, minimizando riesgos y promoviendo la colaboración entre los equipos de desarrollo y operaciones.
+
 
 ## Entorno de desarrollo
 
