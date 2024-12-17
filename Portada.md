@@ -6,12 +6,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Albalat Ortiz, Samuel](https://github.com/samalbalat) | [1-10] |
-| [Alcántara Bernal, Pablo](https://github.com/pabalcber) | [1-10] |
-| [García Chavero, Adrián](https://github.com/adrgarcha) | [1-10] |
-| [Hidalgo Rodríguez, Álvaro](https://github.com/alvhidrod) | [1-10] |
-| [Jiménez Adorna, Nerea](https://github.com/nerjimado) | [1-10] |
-| [Rosado Raya, Santiago](https://github.com/Sangros02) | [1-10] |
+| [Albalat Ortiz, Samuel](https://github.com/samalbalat) | 10 |
+| [Alcántara Bernal, Pablo](https://github.com/pabalcber) | 0 |
+| [García Chavero, Adrián](https://github.com/adrgarcha) | 10 |
+| [Hidalgo Rodríguez, Álvaro](https://github.com/alvhidrod) | 9 |
+| [Jiménez Adorna, Nerea](https://github.com/nerjimado) | 9 |
+| [Rosado Raya, Santiago](https://github.com/Sangros02) | 9 |
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/Mantecao-EGC/mantecao-hub)
