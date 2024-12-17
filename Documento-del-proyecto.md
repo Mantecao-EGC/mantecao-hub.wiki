@@ -48,7 +48,7 @@ La colaboración y el trabajo en equipo han sido fundamentales para el éxito de
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
 El proceso de desarrollo que seguimos está diseñado para garantizar que los cambios se implementen de manera estructurada, eficiente y con un alto nivel de calidad. A continuación describimos cómo manejamos los cambios desde su solicitud inicial hasta su despliegue en producción, destacando las herramientas utilizadas en cada etapa y proporcionando un ejemplo práctico de implementación de un cambio.
 
 ---
